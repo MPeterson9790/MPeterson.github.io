@@ -1,0 +1,67 @@
+MPeterson.github.io/
+├─ _config.yml
+├─ index.md
+├─ about.md
+├─ 404.html
+├─ assets/
+│  └─ css/
+│     └─ style.css
+└─ _posts/
+   └─ 2026-02-12-welcome-to-my-blog.md
+title: "Mark’s Blog"
+description: "Notes, projects, and things I’m learning."
+theme: minima
+
+# Optional (you can change later)
+author: "Mark"
+show_excerpts: true
+minima:
+  skin: auto
+
+# Makes clean URLs like /about/
+permalink: /:categories/:year/:month/:day/:title/
+---
+layout: home
+title: Home
+---
+
+Welcome — this is my personal blog. Here are the latest posts:
+---
+layout: page
+title: About
+permalink: /about/
+---
+
+Hi, I’m Mark.
+
+This is where I share ideas, travel plans, projects, and notes I want to remember.
+---
+layout: default
+permalink: /404.html
+---
+<div style="max-width: 720px; margin: 3rem auto; padding: 0 1rem;">
+  <h1>Page not found</h1>
+  <p>Sorry — that page doesn’t exist.</p>
+  <p><a href="/">Back to home</a></p>
+</div>
+/* Small, safe tweaks on top of the Minima theme */
+.site-title, .site-nav a { letter-spacing: 0.2px; }
+.post-title { line-height: 1.15; }
+.wrapper { max-width: 900px; }
+---
+layout: post
+title: "Welcome to my blog"
+date: 2026-02-12 09:00:00 -0500
+categories: updates
+---
+
+Hello! 👋
+
+This is my first post. I’m starting this blog as a place to share:
+
+- Ideas and notes I don’t want to lose
+- Things I’m learning (work, life, and hobbies)
+- Trip planning and family adventures
+- The occasional review or recommendation
+
+If you’re reading this, thanks for stopping by — more soon.
